@@ -1,3 +1,6 @@
+## 2026.14.3
+- Verion Bump for Gotify 3.1.0
+
 ## 2026.13.3
 - The below changes are all related to changes in 3.0.0
 - API and UI no longer use headers to pass the client token. Cookies are now used.
